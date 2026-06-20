@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Confession — Moments</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>
+  :root {
+    --bg-1: #fff6f8;
+    --bg-2: #ffe3ea;
+    --accent: #ff6b88;
+    --accent-2: #ff4d6d;
+  }
+  .preview-card {
+    position: relative; z-index: 1;
+    background: var(--card); border: 1px solid var(--card-line);
+    border-radius: 20px; padding: 28px 30px;
+    max-width: 280px; margin: 0 auto;
+    box-shadow: var(--shadow);
+  }
+  .preview-to { font-size: .72rem; color: var(--ink-soft); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 6px; }
+  .preview-name { font-family: var(--f-script); font-size: 1.9rem; color: var(--accent); margin-bottom: 14px; }
+  .pulse-line { display: flex; align-items: center; justify-content: center; gap: 3px; height: 26px; }
+  .pulse-bar { width: 3px; background: var(--accent); border-radius: 2px; animation: pulseBar 1.4s ease-in-out infinite; }
+  .pulse-bar:nth-child(1){height:8px; animation-delay:0s;}
+  .pulse-bar:nth-child(2){height:16px; animation-delay:.1s;}
+  .pulse-bar:nth-child(3){height:24px; animation-delay:.2s;}
+  .pulse-bar:nth-child(4){height:14px; animation-delay:.3s;}
+  .pulse-bar:nth-child(5){height:20px; animation-delay:.4s;}
+  .pulse-bar:nth-child(6){height:9px; animation-delay:.5s;}
+  @keyframes pulseBar { 0%,100%{transform:scaleY(.4);} 50%{transform:scaleY(1);} }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="../index.html" class="nav-back">← Moments</a>
+  <a href="mailto:moment.for.you.by.me@gmail.com?subject=I'd%20like%20a%20Love%20Confession" class="nav-cta">Get Yours</a>
+</nav>
+
+<section class="page-hero">
+  <div class="blob-field">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+  </div>
+  <div class="floater-field" id="floaters"></div>
+
+  <div class="r" style="position:relative; z-index:1;">
+    <div class="hero-icon-circle">❤️</div>
+    <div class="eyebrow">Love Confession</div>
+    <h1 class="page-title">Say It With <em>Love</em></h1>
+    <p class="page-sub">Three words. One unforgettable page.</p>
+  </div>
+
+  <div class="r d2" style="margin-top: 36px;">
+    <div class="preview-card">
+      <div class="preview-to">For</div>
+      <div class="preview-name">Aisha ❤️</div>
+      <div class="pulse-line">
+        <div class="pulse-bar"></div><div class="pulse-bar"></div><div class="pulse-bar"></div>
+        <div class="pulse-bar"></div><div class="pulse-bar"></div><div class="pulse-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">
+    <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-head r">
+      <div class="section-eyebrow">What's Inside</div>
+      <h2 class="section-title">Built From <em>Your</em> Story</h2>
+    </div>
+    <div class="icon-feats">
+      <div class="icon-feat r d1"><div class="icon-feat-ico">📸</div><div class="icon-feat-label">Your Photos</div></div>
+      <div class="icon-feat r d2"><div class="icon-feat-ico">🎵</div><div class="icon-feat-label">Your Song</div></div>
+      <div class="icon-feat r d3"><div class="icon-feat-ico">💌</div><div class="icon-feat-label">Your Words</div></div>
+      <div class="icon-feat r d4"><div class="icon-feat-ico">🔗</div><div class="icon-feat-label">Private Link</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="blob-field"><div class="blob blob-b" style="opacity:.3;"></div></div>
+  <div class="section-inner cta-block">
+    <div class="r">
+      <div class="section-eyebrow">Ready?</div>
+      <h2 class="section-title">Tell Them How You <em>Feel</em></h2>
+    </div>
+    <div class="cta-buttons r d1">
+      <a href="mailto:moment.for.you.by.me@gmail.com?subject=I'd%20like%20a%20Love%20Confession" class="icon-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        Email
+      </a>
+      <!-- REPLACE: YOUR_REDDIT_USERNAME -->
+      <a href="https://reddit.com/u/YOUR_REDDIT_USERNAME" class="icon-btn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.115 11.396c.026.179.04.36.04.546 0 3.034-3.541 5.49-7.91 5.49-4.368 0-7.909-2.456-7.909-5.49 0-.186.014-.367.04-.546A1.617 1.617 0 0 1 .5 9.86a1.633 1.633 0 0 1 2.708-1.227 8.21 8.21 0 0 1 4.452-1.41l.838-3.94a.32.32 0 0 1 .377-.25l2.75.583a1.114 1.114 0 1 1-.12.589l-2.452-.52-.745 3.502a8.184 8.184 0 0 1 4.36 1.408 1.633 1.633 0 1 1 1.806 2.715 1.617 1.617 0 0 1-.36.086zm-9.741.514c-.622 0-1.127.617-1.127 1.378 0 .76.505 1.378 1.127 1.378.622 0 1.127-.618 1.127-1.378 0-.761-.505-1.378-1.127-1.378zm5.913 3.476c-.857.857-2.5.92-2.978.92-.477 0-2.12-.063-2.977-.92a.305.305 0 0 1 .431-.432c.534.534 1.673.724 2.546.724.873 0 2.013-.19 2.546-.724a.305.305 0 1 1 .432.432zm-.514-2.098c-.622 0-1.127-.617-1.127-1.378 0-.76.505-1.378 1.127-1.378.623 0 1.127.617 1.127 1.378 0 .76-.504 1.378-1.127 1.378z"/></svg>
+        Reddit
+      </a>
+      <!-- REPLACE: YOUR_X_USERNAME -->
+      <a href="https://x.com/YOUR_X_USERNAME" class="icon-btn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        X
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-logo">Moments</div>
+  <div class="footer-credit">Created with <span class="heart">love</span> ❤️ &nbsp;·&nbsp; moment.for.you.by.me@gmail.com</div>
+</footer>
+
+<script src="../assets/js/app.js"></script>
+<script>
+  initFloaters('floaters', ['❤️','💕','💗','✨'], 14, { minDur: 8, maxDur: 16, minSize: .6, maxSize: 1.3 });
+  initReveal();
+</script>
+</body>
+</html>

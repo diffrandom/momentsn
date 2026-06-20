@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise — Moments</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>
+  :root {
+    --bg-1: #fffdf3;
+    --bg-2: #ffefcd;
+    --accent: #ffab2e;
+    --accent-2: #ff7e6b;
+  }
+  .hero-icon-circle.bounce { animation: cakeBounce 2.6s ease-in-out infinite; }
+  @keyframes cakeBounce {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    25%      { transform: translateY(-14px) rotate(-4deg); }
+    50%      { transform: translateY(0) rotate(0deg); }
+    75%      { transform: translateY(-8px) rotate(4deg); }
+  }
+  .balloon { position: absolute; font-size: 2.4rem; z-index: 1; animation: balloonFloat 6s ease-in-out infinite; opacity: .9; }
+  .balloon-l { left: 8%; top: 22%; animation-delay: 0s; }
+  .balloon-r { right: 8%; top: 30%; animation-delay: 1.2s; }
+  @keyframes balloonFloat {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50%      { transform: translateY(-22px) rotate(3deg); }
+  }
+  .chip-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; position: relative; z-index: 1; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--card); border: 1px solid var(--card-line);
+    border-radius: 50px; padding: 10px 18px; font-size: .85rem; font-weight: 500;
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="../index.html" class="nav-back">← Moments</a>
+  <a href="mailto:moment.for.you.by.me@gmail.com?subject=I'd%20like%20a%20Birthday%20Surprise" class="nav-cta">Get Yours</a>
+</nav>
+
+<section class="page-hero">
+  <div class="blob-field">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+  </div>
+  <div class="floater-field" id="floaters"></div>
+  <span class="balloon balloon-l">🎈</span>
+  <span class="balloon balloon-r">🎈</span>
+
+  <div class="r" style="position:relative; z-index:1;">
+    <div class="hero-icon-circle bounce">🎂</div>
+    <div class="eyebrow">Birthday Surprise</div>
+    <h1 class="page-title">Make Their Day <em>Glow</em></h1>
+    <p class="page-sub">A gift they'll reopen every year.</p>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">
+    <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-head r">
+      <div class="section-eyebrow">Why We Love You</div>
+      <h2 class="section-title">In <em>Their</em> Words</h2>
+    </div>
+    <div class="chip-row r d1">
+      <div class="chip">😂 Your Laugh</div>
+      <div class="chip">🤗 Your Warmth</div>
+      <div class="chip">🎶 Your Taste</div>
+      <div class="chip">💫 Your Spark</div>
+      <div class="chip">🌟 Just... You</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="icon-feats">
+      <div class="icon-feat r d1"><div class="icon-feat-ico">📸</div><div class="icon-feat-label">Their Photos</div></div>
+      <div class="icon-feat r d2"><div class="icon-feat-ico">🎵</div><div class="icon-feat-label">Their Song</div></div>
+      <div class="icon-feat r d3"><div class="icon-feat-ico">🎂</div><div class="icon-feat-label">Candle Moment</div></div>
+      <div class="icon-feat r d4"><div class="icon-feat-ico">🔗</div><div class="icon-feat-label">Private Link</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="blob-field"><div class="blob blob-b" style="opacity:.3;"></div></div>
+  <div class="section-inner cta-block">
+    <div class="r">
+      <div class="section-eyebrow">Ready?</div>
+      <h2 class="section-title">Give Them <em>This</em> Year</h2>
+    </div>
+    <div class="cta-buttons r d1">
+      <a href="mailto:moment.for.you.by.me@gmail.com?subject=I'd%20like%20a%20Birthday%20Surprise" class="icon-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        Email
+      </a>
+      <!-- REPLACE: YOUR_REDDIT_USERNAME -->
+      <a href="https://reddit.com/u/YOUR_REDDIT_USERNAME" class="icon-btn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.115 11.396c.026.179.04.36.04.546 0 3.034-3.541 5.49-7.91 5.49-4.368 0-7.909-2.456-7.909-5.49 0-.186.014-.367.04-.546A1.617 1.617 0 0 1 .5 9.86a1.633 1.633 0 0 1 2.708-1.227 8.21 8.21 0 0 1 4.452-1.41l.838-3.94a.32.32 0 0 1 .377-.25l2.75.583a1.114 1.114 0 1 1-.12.589l-2.452-.52-.745 3.502a8.184 8.184 0 0 1 4.36 1.408 1.633 1.633 0 1 1 1.806 2.715 1.617 1.617 0 0 1-.36.086zm-9.741.514c-.622 0-1.127.617-1.127 1.378 0 .76.505 1.378 1.127 1.378.622 0 1.127-.618 1.127-1.378 0-.761-.505-1.378-1.127-1.378zm5.913 3.476c-.857.857-2.5.92-2.978.92-.477 0-2.12-.063-2.977-.92a.305.305 0 0 1 .431-.432c.534.534 1.673.724 2.546.724.873 0 2.013-.19 2.546-.724a.305.305 0 1 1 .432.432zm-.514-2.098c-.622 0-1.127-.617-1.127-1.378 0-.76.505-1.378 1.127-1.378.623 0 1.127.617 1.127 1.378 0 .76-.504 1.378-1.127 1.378z"/></svg>
+        Reddit
+      </a>
+      <!-- REPLACE: YOUR_X_USERNAME -->
+      <a href="https://x.com/YOUR_X_USERNAME" class="icon-btn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        X
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-logo">Moments</div>
+  <div class="footer-credit">Created with <span class="heart">love</span> ❤️ &nbsp;·&nbsp; moment.for.you.by.me@gmail.com</div>
+</footer>
+
+<script src="../assets/js/app.js"></script>
+<script>
+  initFloaters('floaters', ['🎉','✨','🎊','⭐'], 16, { minDur: 7, maxDur: 14, minSize: .7, maxSize: 1.3 });
+  initReveal();
+</script>
+</body>
+</html>

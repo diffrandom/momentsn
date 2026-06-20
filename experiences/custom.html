@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Something Unique — Moments</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>
+  :root {
+    --bg-1: #f9f5ff;
+    --bg-2: #ece0ff;
+    --accent: #a98bf0;
+    --accent-2: #ff9ec9;
+  }
+  .kaleido { position: relative; z-index: 1; width: 230px; height: 230px; margin: 0 auto; }
+  .kaleido .hero-icon-circle { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); margin: 0; }
+  .kaleido-spin { position: absolute; inset: 0; animation: spin 70s linear infinite; }
+  .kaleido-item {
+    position: absolute; top: 50%; left: 50%; font-size: 1.3rem;
+    transform-origin: 0 0; animation: counterSpin2 70s linear infinite;
+  }
+  .kaleido-item:nth-child(1){ transform: rotate(0deg)   translate(108px); }
+  .kaleido-item:nth-child(2){ transform: rotate(45deg)  translate(108px); }
+  .kaleido-item:nth-child(3){ transform: rotate(90deg)  translate(108px); }
+  .kaleido-item:nth-child(4){ transform: rotate(135deg) translate(108px); }
+  .kaleido-item:nth-child(5){ transform: rotate(180deg) translate(108px); }
+  .kaleido-item:nth-child(6){ transform: rotate(225deg) translate(108px); }
+  .kaleido-item:nth-child(7){ transform: rotate(270deg) translate(108px); }
+  .kaleido-item:nth-child(8){ transform: rotate(315deg) translate(108px); }
+  @keyframes spin { from{transform:rotate(0deg);} to{transform:rotate(360deg);} }
+  @keyframes counterSpin2 { from{transform:rotate(0deg) translate(108px) rotate(0deg);} to{transform:rotate(0deg) translate(108px) rotate(-360deg);} }
+
+  .idea-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; position: relative; z-index: 1; }
+  .idea-chip {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--card); border: 1px solid var(--card-line);
+    border-radius: 50px; padding: 10px 18px; font-size: .82rem; font-weight: 500;
+    transition: transform .25s, border-color .25s;
+  }
+  .idea-chip:hover { transform: translateY(-3px); border-color: var(--accent); }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="../index.html" class="nav-back">← Moments</a>
+  <a href="mailto:moment.for.you.by.me@gmail.com?subject=I%20have%20a%20custom%20idea" class="nav-cta">Share Idea →</a>
+</nav>
+
+<section class="page-hero">
+  <div class="blob-field">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+    <div class="blob blob-c" style="background: var(--accent-2);"></div>
+  </div>
+
+  <div class="r" style="position:relative; z-index:1;">
+    <div class="kaleido">
+      <div class="hero-icon-circle" style="animation:none;">✨</div>
+      <div class="kaleido-spin">
+        <span class="kaleido-item">🎓</span><span class="kaleido-item">👶</span><span class="kaleido-item">🐶</span>
+        <span class="kaleido-item">🎮</span><span class="kaleido-item">🎬</span><span class="kaleido-item">✈️</span>
+        <span class="kaleido-item">💌</span><span class="kaleido-item">🏡</span>
+      </div>
+    </div>
+    <div class="eyebrow" style="margin-top: 22px;">Something Unique</div>
+    <h1 class="page-title">Your Idea. <em>Built</em> For You.</h1>
+    <p class="page-sub">If you can imagine it, I can build it.</p>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">
+    <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-head r">
+      <div class="section-eyebrow">Some Ideas People Asked For</div>
+      <h2 class="section-title">Anything You <em>Imagine</em></h2>
+    </div>
+    <div class="idea-chips r d1">
+      <div class="idea-chip">🎓 Graduation</div>
+      <div class="idea-chip">🎄 Christmas</div>
+      <div class="idea-chip">👶 Baby Reveal</div>
+      <div class="idea-chip">🎉 Achievement</div>
+      <div class="idea-chip">✈️ Long Distance</div>
+      <div class="idea-chip">💌 Apology</div>
+      <div class="idea-chip">🏡 Family</div>
+      <div class="idea-chip">🐶 Pet Tribute</div>
+      <div class="idea-chip">🎮 Gamer Theme</div>
+      <div class="idea-chip">🎬 Movie Theme</div>
+      <div class="idea-chip">🌌 Space Theme</div>
+      <div class="idea-chip">✨ Your Idea</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="blob-field"><div class="blob blob-a" style="opacity:.3;"></div></div>
+  <div class="section-inner cta-block">
+    <div class="r">
+      <div class="section-eyebrow">Ready?</div>
+      <h2 class="section-title">Tell Me <em>Everything</em></h2>
+    </div>
+    <div class="cta-buttons r d1">
+      <a href="mailto:moment.for.you.by.me@gmail.com?subject=I%20have%20a%20custom%20idea" class="icon-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        Email
+      </a>
+      <!-- REPLACE: YOUR_REDDIT_USERNAME -->
+      <a href="https://reddit.com/u/YOUR_REDDIT_USERNAME" class="icon-btn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.115 11.396c.026.179.04.36.04.546 0 3.034-3.541 5.49-7.91 5.49-4.368 0-7.909-2.456-7.909-5.49 0-.186.014-.367.04-.546A1.617 1.617 0 0 1 .5 9.86a1.633 1.633 0 0 1 2.708-1.227 8.21 8.21 0 0 1 4.452-1.41l.838-3.94a.32.32 0 0 1 .377-.25l2.75.583a1.114 1.114 0 1 1-.12.589l-2.452-.52-.745 3.502a8.184 8.184 0 0 1 4.36 1.408 1.633 1.633 0 1 1 1.806 2.715 1.617 1.617 0 0 1-.36.086zm-9.741.514c-.622 0-1.127.617-1.127 1.378 0 .76.505 1.378 1.127 1.378.622 0 1.127-.618 1.127-1.378 0-.761-.505-1.378-1.127-1.378zm5.913 3.476c-.857.857-2.5.92-2.978.92-.477 0-2.12-.063-2.977-.92a.305.305 0 0 1 .431-.432c.534.534 1.673.724 2.546.724.873 0 2.013-.19 2.546-.724a.305.305 0 1 1 .432.432zm-.514-2.098c-.622 0-1.127-.617-1.127-1.378 0-.76.505-1.378 1.127-1.378.623 0 1.127.617 1.127 1.378 0 .76-.504 1.378-1.127 1.378z"/></svg>
+        Reddit
+      </a>
+      <!-- REPLACE: YOUR_X_USERNAME -->
+      <a href="https://x.com/YOUR_X_USERNAME" class="icon-btn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        X
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-logo">Moments</div>
+  <div class="footer-credit">Created with <span class="heart">love</span> ❤️ &nbsp;·&nbsp; moment.for.you.by.me@gmail.com</div>
+</footer>
+
+<script src="../assets/js/app.js"></script>
+<script>
+  initReveal();
+</script>
+</body>
+</html>
